@@ -1,7 +1,7 @@
 import { createClient } from "redis";
-import { Redis_Url } from "../common/index.js";
+import { REDIS_URL } from "../common/index.js";
 export const redisClient = createClient({
-  url: Redis_Url,
+  url: process.env.REDIS_URL,
 });
 export const connectRedis = async () => {
   redisClient
